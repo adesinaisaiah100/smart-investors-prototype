@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#050E09" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="description" content="Smart Investors — Interactive Nigerian Stock Market (NGX) Analytics, Portfolio Tracking & Financial Education Mobile App Prototype." />
+  <title>SMART INVESTORS — Strategy. Skills. Stability.</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d2b1b'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='26' fill='%235ce68a'%3ESI%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Desktop Showcase Backdrop (Automatically becomes full-bleed native mobile app on phones) -->
+  <div class="desktop-stage">
+    <aside class="desktop-sidebar" aria-label="Prototype overview">
+      <div class="stage-brand">
+        <div class="stage-logo-mark">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+        </div>
+        <div>
+          <span class="stage-brand-title">SMART INVESTORS</span>
+          <span class="stage-brand-sub">Interactive Mobile Prototype · NGX</span>
+        </div>
+      </div>
+
+      <h1 class="stage-headline">Nigerian Market Intelligence, Crafted Like a Flagship App</h1>
+      <p class="stage-desc">
+        Explore the complete mobile user experience — frosted-glass surfaces, spring-animated bottom sheets, tactile controls, live portfolio recalculation, and all 18 Nigerian investment modules.
+      </p>
+
+      <div class="stage-highlights">
+        <div class="stage-highlight-item">
+          <span class="stage-dot"></span>
+          <div>
+            <strong>All 18 Investment Tools Interactive</strong>
+            <p>Terminal, Portfolio, Dividends, Screener, Compare, AI Analyst, Heatmap, Calculators, Academy, Bookshop &amp; Consultation.</p>
+          </div>
+        </div>
+        <div class="stage-highlight-item">
+          <span class="stage-dot"></span>
+          <div>
+            <strong>Live Portfolio &amp; Chart Scrubbing</strong>
+            <p>Touch or hover the portfolio chart to inspect dates, or log new NGX holdings to watch totals &amp; dividends update live.</p>
+          </div>
+        </div>
+        <div class="stage-highlight-item">
+          <span class="stage-dot"></span>
+          <div>
+            <strong>Compliance-First Path A Architecture</strong>
+            <p>Non-custodial analytics &amp; education model with sponsored placements reserved for SEC-licensed institutions.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stage-actions">
+        <a href="docs/Smart_Investors_Client_Executive_Brief.pdf" target="_blank" rel="noopener" class="stage-btn-primary" id="desktopPdfBtn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          Client Executive Brief (PDF)
+        </a>
+        <button type="button" class="stage-btn-secondary" id="resetDemoBtn">
+          Reset Demo Data
+        </button>
+      </div>
+
+      <p class="stage-footnote">
+        * Prototype uses simulated NGX market data for preview. Open this link on any smartphone for a native full-screen app experience.
+      </p>
+    </aside>
+
+    <!-- Mobile App Device Frame -->
+    <div class="phone-shell" id="phoneShell">
+      <div class="phone-notch" aria-hidden="true"></div>
+
+      <!-- App Root -->
+      <div class="app-root" id="appRoot">
+        <!-- Ambient Emerald Depth Orbs (Subtle glass backdrop illumination) -->
+        <div class="ambient-layer" aria-hidden="true">
+          <div class="ambient-orb orb-1"></div>
+          <div class="ambient-orb orb-2"></div>
+        </div>
+
+        <!-- Global Frosted Glass Header -->
+        <header class="app-header" id="appHeader">
+          <div class="header-left">
+            <button type="button" class="icon-btn" id="menuBtn" aria-label="Open menu">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12.5" x2="15" y2="12.5"/><line x1="4" y1="18" x2="18" y2="18"/></svg>
+            </button>
+            <button type="button" class="icon-btn hidden" id="backBtn" aria-label="Go back">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="brand-lockup" id="brandLockup">
+              <span class="brand-title">SMART INVESTORS</span>
+              <span class="brand-tagline">Strategy. Skills. Stability.</span>
+            </div>
+            <div class="page-lockup hidden" id="pageLockup">
+              <span class="page-title" id="pageTitle">Tool</span>
+              <span class="page-subtitle" id="pageSubtitle">NGX Intelligence</span>
+            </div>
+          </div>
+
+          <div class="header-right">
+            <button type="button" class="icon-btn" id="notifBtn" aria-label="Market notifications">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              <span class="notif-dot" id="notifDot"></span>
+            </button>
+            <button type="button" class="icon-btn" id="privacyBtn" aria-label="Toggle balance visibility">
+              <svg id="eyeIcon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </header>
+
+        <!-- Main Scrollable Viewport -->
+        <main class="app-main" id="appMain" role="main"></main>
+
+        <!-- Floating Centered Frosted-Glass Bottom Dock with Sliding Active Indicator -->
+        <div class="bottom-nav-wrap">
+          <nav class="bottom-nav" id="bottomNav" aria-label="Main navigation">
+            <div class="nav-slider" id="navSlider" aria-hidden="true"></div>
+            <button type="button" class="nav-item active" data-tab="home" data-idx="0" id="navHome">
+              <span class="nav-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1.5 1.5 0 0 1-1.5 1.5h-4.5v-6h-6v6H4.5A1.5 1.5 0 0 1 3 20z"/></svg>
+              </span>
+              <span>Home</span>
+            </button>
+            <button type="button" class="nav-item" data-tab="terminal" data-idx="1" id="navMarkets">
+              <span class="nav-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><rect x="5" y="11" width="3.5" height="6" rx="1"/><rect x="10.25" y="6" width="3.5" height="11" rx="1"/><rect x="15.5" y="13" width="3.5" height="4" rx="1"/></svg>
+              </span>
+              <span>Markets</span>
+            </button>
+            <button type="button" class="nav-item" data-tab="portfolio" data-idx="2" id="navPortfolio">
+              <span class="nav-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-1"/><path d="M16 12h5v4h-5a2 2 0 0 1 0-4z"/></svg>
+              </span>
+              <span>Portfolio</span>
+            </button>
+            <button type="button" class="nav-item" data-tab="ai-analyst" data-idx="3" id="navAi">
+              <span class="nav-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 16l.9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9L19 16z"/></svg>
+              </span>
+              <span>Analyst</span>
+            </button>
+            <button type="button" class="nav-item" data-tab="tools" data-idx="4" id="navTools">
+              <span class="nav-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>
+              </span>
+              <span>Tools</span>
+            </button>
+          </nav>
+        </div>
+
+        <!-- Animated Frosted-Glass Side Drawer -->
+        <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+        <aside class="side-drawer" id="sideDrawer" aria-label="Account and app menu" aria-hidden="true">
+          <div class="drawer-header">
+            <div class="drawer-user">
+              <div class="avatar">AO</div>
+              <div>
+                <div class="drawer-name">Adaeze Okafor</div>
+                <div class="drawer-plan">Smart Pro · NGX Demo</div>
+              </div>
+            </div>
+            <button type="button" class="icon-btn" id="closeDrawerBtn" aria-label="Close menu">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+          </div>
+          <div class="drawer-section-label">Quick Navigation</div>
+          <div class="drawer-links">
+            <button type="button" class="drawer-link" data-nav="home">Dashboard Overview</button>
+            <button type="button" class="drawer-link" data-nav="tools">All 18 Investment Tools</button>
+            <button type="button" class="drawer-link" data-nav="watchlist">My Watchlist &amp; Alerts</button>
+            <button type="button" class="drawer-link" data-nav="academy">Smart Investors Academy</button>
+            <button type="button" class="drawer-link" data-nav="consultation">Book a Consultation</button>
+          </div>
+          <div class="drawer-section-label">Client Brief &amp; Demo</div>
+          <div class="drawer-links">
+            <a class="drawer-link drawer-link-accent" href="docs/Smart_Investors_Client_Executive_Brief.pdf" target="_blank" rel="noopener">
+              Executive Brief (PDF) ↗
+            </a>
+            <button type="button" class="drawer-link" id="drawerPartnerBtn">Licensed Broker Partners</button>
+            <button type="button" class="drawer-link" id="drawerResetBtn">Reset Demo Portfolio</button>
+          </div>
+          <div class="drawer-footer">
+            <p><strong>Educational &amp; Analytics Prototype</strong></p>
+            <p>Simulated NGX data for interactive preview. Not licensed investment advice.</p>
+          </div>
+        </aside>
+
+        <!-- Spring-Animated Frosted-Glass Bottom Sheet (Supports Swipe-Down Dismiss) -->
+        <div class="sheet-backdrop" id="sheetBackdrop" aria-hidden="true"></div>
+        <section class="bottom-sheet" id="bottomSheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" aria-hidden="true">
+          <div class="sheet-drag-zone" id="sheetDragZone">
+            <div class="sheet-handle" aria-hidden="true"></div>
+          </div>
+          <div class="sheet-header">
+            <div style="min-width:0;">
+              <h2 class="sheet-title" id="sheetTitle">Details</h2>
+              <p class="sheet-subtitle" id="sheetSubtitle"></p>
+            </div>
+            <button type="button" class="icon-btn" id="closeSheetBtn" aria-label="Close modal">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+          </div>
+          <div class="sheet-body" id="sheetBody"></div>
+        </section>
+
+        <!-- Floating Glass Toast Notification -->
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
